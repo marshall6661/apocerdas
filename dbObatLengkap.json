@@ -1,0 +1,1002 @@
+{
+  "aspirin": {
+    "nama": "Aspirin (Asam Asetilsalisilat)",
+    "indikasi": "nyeri, demam, pencegahan trombosis",
+    "poin": [
+      "Indikasi: nyeri, demam, pencegahan trombosis.",
+      "Dosis umum dewasa: 75–100 mg sekali/hari (profilaksis); 300–900 mg tiap 4–6 jam untuk analgesik.",
+      "Cara pakai: ikuti petunjuk dokter atau pharmacist; beberapa obat perlu diminum bersama atau setelah makan.",
+      "Peringatan: ringkasan umum — verifikasi dengan petunjuk resmi (SmPC/BPOM) dan konsultasikan dengan tenaga kesehatan."
+    ]
+  },
+  "paracetamol": {
+    "nama": "Paracetamol (Acetaminophen)",
+    "indikasi": "demam, nyeri ringan-sedang",
+    "poin": [
+      "Indikasi: demam, nyeri ringan-sedang.",
+      "Dosis umum dewasa: 500–1000 mg tiap 4–6 jam; maks 3–4 g/24 jam.",
+      "Cara pakai: ikuti petunjuk dokter atau pharmacist; beberapa obat perlu diminum bersama atau setelah makan.",
+      "Peringatan: ringkasan umum — verifikasi dengan petunjuk resmi (SmPC/BPOM) dan konsultasikan dengan tenaga kesehatan."
+    ]
+  },
+  "ibuprofen": {
+    "nama": "Ibuprofen",
+    "indikasi": "nyeri, inflamasi, demam",
+    "poin": [
+      "Indikasi: nyeri, inflamasi, demam.",
+      "Dosis umum dewasa: 200–400 mg tiap 4–6 jam; resep hingga 600 mg per dosis.",
+      "Cara pakai: ikuti petunjuk dokter atau pharmacist; beberapa obat perlu diminum bersama atau setelah makan.",
+      "Peringatan: ringkasan umum — verifikasi dengan petunjuk resmi (SmPC/BPOM) dan konsultasikan dengan tenaga kesehatan."
+    ]
+  },
+  "amoksisilin": {
+    "nama": "Amoksisilin",
+    "indikasi": "infeksi bakteri umum",
+    "poin": [
+      "Indikasi: infeksi bakteri umum.",
+      "Dosis umum dewasa: 500 mg tiap 8 jam atau 875 mg tiap 12 jam.",
+      "Cara pakai: ikuti petunjuk dokter atau pharmacist; beberapa obat perlu diminum bersama atau setelah makan.",
+      "Peringatan: ringkasan umum — verifikasi dengan petunjuk resmi (SmPC/BPOM) dan konsultasikan dengan tenaga kesehatan."
+    ]
+  },
+  "azitromisin": {
+    "nama": "Azitromisin",
+    "indikasi": "infeksi saluran pernapasan, beberapa infeksi seksual",
+    "poin": [
+      "Indikasi: infeksi saluran pernapasan, beberapa infeksi seksual.",
+      "Dosis umum dewasa: 500 mg sekali sehari (3 hari) atau 1 g sekali.",
+      "Cara pakai: ikuti petunjuk dokter atau pharmacist; beberapa obat perlu diminum bersama atau setelah makan.",
+      "Peringatan: ringkasan umum — verifikasi dengan petunjuk resmi (SmPC/BPOM) dan konsultasikan dengan tenaga kesehatan."
+    ]
+  },
+  "ciprofloxacin": {
+    "nama": "Ciprofloxacin",
+    "indikasi": "infeksi bakteri tertentu",
+    "poin": [
+      "Indikasi: infeksi bakteri tertentu.",
+      "Dosis umum dewasa: 500 mg dua kali sehari.",
+      "Cara pakai: ikuti petunjuk dokter atau pharmacist; beberapa obat perlu diminum bersama atau setelah makan.",
+      "Peringatan: ringkasan umum — verifikasi dengan petunjuk resmi (SmPC/BPOM) dan konsultasikan dengan tenaga kesehatan."
+    ]
+  },
+  "doxycycline": {
+    "nama": "Doxycycline",
+    "indikasi": "infeksi bakteri, acne",
+    "poin": [
+      "Indikasi: infeksi bakteri, acne.",
+      "Dosis umum dewasa: 100 mg dua kali sehari.",
+      "Cara pakai: ikuti petunjuk dokter atau pharmacist; beberapa obat perlu diminum bersama atau setelah makan.",
+      "Peringatan: ringkasan umum — verifikasi dengan petunjuk resmi (SmPC/BPOM) dan konsultasikan dengan tenaga kesehatan."
+    ]
+  },
+  "ceftriaxone": {
+    "nama": "Ceftriaxone",
+    "indikasi": "infeksi serius (IV/IM)",
+    "poin": [
+      "Indikasi: infeksi serius (IV/IM).",
+      "Dosis umum dewasa: 1–2 g sekali sehari IV/IM tergantung indikasi.",
+      "Cara pakai: ikuti petunjuk dokter atau pharmacist; beberapa obat perlu diminum bersama atau setelah makan.",
+      "Peringatan: ringkasan umum — verifikasi dengan petunjuk resmi (SmPC/BPOM) dan konsultasikan dengan tenaga kesehatan."
+    ]
+  },
+  "cefalexin": {
+    "nama": "Cefalexin",
+    "indikasi": "infeksi kulit, saluran napas ringan",
+    "poin": [
+      "Indikasi: infeksi kulit, saluran napas ringan.",
+      "Dosis umum dewasa: 250–500 mg tiap 6–12 jam.",
+      "Cara pakai: ikuti petunjuk dokter atau pharmacist; beberapa obat perlu diminum bersama atau setelah makan.",
+      "Peringatan: ringkasan umum — verifikasi dengan petunjuk resmi (SmPC/BPOM) dan konsultasikan dengan tenaga kesehatan."
+    ]
+  },
+  "vancomycin": {
+    "nama": "Vancomycin",
+    "indikasi": "infeksi gram-positif serius, C. difficile (oral)",
+    "poin": [
+      "Indikasi: infeksi gram-positif serius, C. difficile (oral).",
+      "Dosis umum dewasa: dosis IV berdasarkan berat; oral 125–500 mg tiap 6 jam untuk C.diff.",
+      "Cara pakai: ikuti petunjuk dokter atau pharmacist; beberapa obat perlu diminum bersama atau setelah makan.",
+      "Peringatan: ringkasan umum — verifikasi dengan petunjuk resmi (SmPC/BPOM) dan konsultasikan dengan tenaga kesehatan."
+    ]
+  },
+  "gentamicin": {
+    "nama": "Gentamicin",
+    "indikasi": "infeksi gram-negatif serius",
+    "poin": [
+      "Indikasi: infeksi gram-negatif serius.",
+      "Dosis umum dewasa: dosis berdasarkan berat; pantau level serum.",
+      "Cara pakai: ikuti petunjuk dokter atau pharmacist; beberapa obat perlu diminum bersama atau setelah makan.",
+      "Peringatan: ringkasan umum — verifikasi dengan petunjuk resmi (SmPC/BPOM) dan konsultasikan dengan tenaga kesehatan."
+    ]
+  },
+  "linezolid": {
+    "nama": "Linezolid",
+    "indikasi": "infeksi gram-positif resisten",
+    "poin": [
+      "Indikasi: infeksi gram-positif resisten.",
+      "Dosis umum dewasa: 600 mg dua kali sehari.",
+      "Cara pakai: ikuti petunjuk dokter atau pharmacist; beberapa obat perlu diminum bersama atau setelah makan.",
+      "Peringatan: ringkasan umum — verifikasi dengan petunjuk resmi (SmPC/BPOM) dan konsultasikan dengan tenaga kesehatan."
+    ]
+  },
+  "levofloxacin": {
+    "nama": "Levofloxacin",
+    "indikasi": "infeksi saluran napas, UTI tertentu",
+    "poin": [
+      "Indikasi: infeksi saluran napas, UTI tertentu.",
+      "Dosis umum dewasa: 500–750 mg sekali sehari.",
+      "Cara pakai: ikuti petunjuk dokter atau pharmacist; beberapa obat perlu diminum bersama atau setelah makan.",
+      "Peringatan: ringkasan umum — verifikasi dengan petunjuk resmi (SmPC/BPOM) dan konsultasikan dengan tenaga kesehatan."
+    ]
+  },
+  "meropenem": {
+    "nama": "Meropenem",
+    "indikasi": "infeksi berat multi-drug",
+    "poin": [
+      "Indikasi: infeksi berat multi-drug.",
+      "Dosis umum dewasa: 500 mg–1 g tiap 8 jam IV.",
+      "Cara pakai: ikuti petunjuk dokter atau pharmacist; beberapa obat perlu diminum bersama atau setelah makan.",
+      "Peringatan: ringkasan umum — verifikasi dengan petunjuk resmi (SmPC/BPOM) dan konsultasikan dengan tenaga kesehatan."
+    ]
+  },
+  "piperacillin_tazobactam": {
+    "nama": "Piperacillin/Tazobactam",
+    "indikasi": "infeksi nosokomial kompleks",
+    "poin": [
+      "Indikasi: infeksi nosokomial kompleks.",
+      "Dosis umum dewasa: 3.375–4.5 g tiap 6–8 jam IV.",
+      "Cara pakai: ikuti petunjuk dokter atau pharmacist; beberapa obat perlu diminum bersama atau setelah makan.",
+      "Peringatan: ringkasan umum — verifikasi dengan petunjuk resmi (SmPC/BPOM) dan konsultasikan dengan tenaga kesehatan."
+    ]
+  },
+  "kotrimoksazol": {
+    "nama": "Kotrimoksazol",
+    "indikasi": "infeksi saluran kemih, PCP profilaksis",
+    "poin": [
+      "Indikasi: infeksi saluran kemih, PCP profilaksis.",
+      "Dosis umum dewasa: 160/800 mg dua kali sehari (contoh).",
+      "Cara pakai: ikuti petunjuk dokter atau pharmacist; beberapa obat perlu diminum bersama atau setelah makan.",
+      "Peringatan: ringkasan umum — verifikasi dengan petunjuk resmi (SmPC/BPOM) dan konsultasikan dengan tenaga kesehatan."
+    ]
+  },
+  "metronidazole": {
+    "nama": "Metronidazole",
+    "indikasi": "infeksi anaerob, BV, trichomonas",
+    "poin": [
+      "Indikasi: infeksi anaerob, BV, trichomonas.",
+      "Dosis umum dewasa: 400–500 mg tiap 8–12 jam.",
+      "Cara pakai: ikuti petunjuk dokter atau pharmacist; beberapa obat perlu diminum bersama atau setelah makan.",
+      "Peringatan: ringkasan umum — verifikasi dengan petunjuk resmi (SmPC/BPOM) dan konsultasikan dengan tenaga kesehatan."
+    ]
+  },
+  "nitrofurantoin": {
+    "nama": "Nitrofurantoin",
+    "indikasi": "UTI non-komplikasi",
+    "poin": [
+      "Indikasi: UTI non-komplikasi.",
+      "Dosis umum dewasa: 50–100 mg dua kali sehari.",
+      "Cara pakai: ikuti petunjuk dokter atau pharmacist; beberapa obat perlu diminum bersama atau setelah makan.",
+      "Peringatan: ringkasan umum — verifikasi dengan petunjuk resmi (SmPC/BPOM) dan konsultasikan dengan tenaga kesehatan."
+    ]
+  },
+  "acyclovir": {
+    "nama": "Acyclovir",
+    "indikasi": "herpes simplex, varisela",
+    "poin": [
+      "Indikasi: herpes simplex, varisela.",
+      "Dosis umum dewasa: 200–800 mg 5×/hari atau sesuai indikasi.",
+      "Cara pakai: ikuti petunjuk dokter atau pharmacist; beberapa obat perlu diminum bersama atau setelah makan.",
+      "Peringatan: ringkasan umum — verifikasi dengan petunjuk resmi (SmPC/BPOM) dan konsultasikan dengan tenaga kesehatan."
+    ]
+  },
+  "oseltamivir": {
+    "nama": "Oseltamivir",
+    "indikasi": "influenza",
+    "poin": [
+      "Indikasi: influenza.",
+      "Dosis umum dewasa: 75 mg dua kali sehari selama 5 hari.",
+      "Cara pakai: ikuti petunjuk dokter atau pharmacist; beberapa obat perlu diminum bersama atau setelah makan.",
+      "Peringatan: ringkasan umum — verifikasi dengan petunjuk resmi (SmPC/BPOM) dan konsultasikan dengan tenaga kesehatan."
+    ]
+  },
+  "fluconazole": {
+    "nama": "Fluconazole",
+    "indikasi": "kandidiasis oral/vaginal",
+    "poin": [
+      "Indikasi: kandidiasis oral/vaginal.",
+      "Dosis umum dewasa: 150 mg sekali (kandidiasis vagina) atau sesuai indikasi.",
+      "Cara pakai: ikuti petunjuk dokter atau pharmacist; beberapa obat perlu diminum bersama atau setelah makan.",
+      "Peringatan: ringkasan umum — verifikasi dengan petunjuk resmi (SmPC/BPOM) dan konsultasikan dengan tenaga kesehatan."
+    ]
+  },
+  "terbinafine": {
+    "nama": "Terbinafine",
+    "indikasi": "infeksi jamur kulit, onikomikosis",
+    "poin": [
+      "Indikasi: infeksi jamur kulit, onikomikosis.",
+      "Dosis umum dewasa: 250 mg sekali sehari (onkikomikosis).",
+      "Cara pakai: ikuti petunjuk dokter atau pharmacist; beberapa obat perlu diminum bersama atau setelah makan.",
+      "Peringatan: ringkasan umum — verifikasi dengan petunjuk resmi (SmPC/BPOM) dan konsultasikan dengan tenaga kesehatan."
+    ]
+  },
+  "atorvastatin": {
+    "nama": "Atorvastatin",
+    "indikasi": "hiperlipidemia",
+    "poin": [
+      "Indikasi: hiperlipidemia.",
+      "Dosis umum dewasa: 10–80 mg sekali sehari.",
+      "Cara pakai: ikuti petunjuk dokter atau pharmacist; beberapa obat perlu diminum bersama atau setelah makan.",
+      "Peringatan: ringkasan umum — verifikasi dengan petunjuk resmi (SmPC/BPOM) dan konsultasikan dengan tenaga kesehatan."
+    ]
+  },
+  "simvastatin": {
+    "nama": "Simvastatin",
+    "indikasi": "hiperlipidemia",
+    "poin": [
+      "Indikasi: hiperlipidemia.",
+      "Dosis umum dewasa: 10–40 mg sekali sehari (biasanya malam).",
+      "Cara pakai: ikuti petunjuk dokter atau pharmacist; beberapa obat perlu diminum bersama atau setelah makan.",
+      "Peringatan: ringkasan umum — verifikasi dengan petunjuk resmi (SmPC/BPOM) dan konsultasikan dengan tenaga kesehatan."
+    ]
+  },
+  "rosuvastatin": {
+    "nama": "Rosuvastatin",
+    "indikasi": "hiperlipidemia",
+    "poin": [
+      "Indikasi: hiperlipidemia.",
+      "Dosis umum dewasa: 5–40 mg sekali sehari.",
+      "Cara pakai: ikuti petunjuk dokter atau pharmacist; beberapa obat perlu diminum bersama atau setelah makan.",
+      "Peringatan: ringkasan umum — verifikasi dengan petunjuk resmi (SmPC/BPOM) dan konsultasikan dengan tenaga kesehatan."
+    ]
+  },
+  "pravastatin": {
+    "nama": "Pravastatin",
+    "indikasi": "hiperlipidemia",
+    "poin": [
+      "Indikasi: hiperlipidemia.",
+      "Dosis umum dewasa: 10–40 mg sekali sehari.",
+      "Cara pakai: ikuti petunjuk dokter atau pharmacist; beberapa obat perlu diminum bersama atau setelah makan.",
+      "Peringatan: ringkasan umum — verifikasi dengan petunjuk resmi (SmPC/BPOM) dan konsultasikan dengan tenaga kesehatan."
+    ]
+  },
+  "lisinopril": {
+    "nama": "Lisinopril",
+    "indikasi": "hipertensi, gagal jantung",
+    "poin": [
+      "Indikasi: hipertensi, gagal jantung.",
+      "Dosis umum dewasa: 10–20 mg sekali sehari (sesuaikan).",
+      "Cara pakai: ikuti petunjuk dokter atau pharmacist; beberapa obat perlu diminum bersama atau setelah makan.",
+      "Peringatan: ringkasan umum — verifikasi dengan petunjuk resmi (SmPC/BPOM) dan konsultasikan dengan tenaga kesehatan."
+    ]
+  },
+  "enalapril": {
+    "nama": "Enalapril",
+    "indikasi": "hipertensi, gagal jantung",
+    "poin": [
+      "Indikasi: hipertensi, gagal jantung.",
+      "Dosis umum dewasa: 5–20 mg per hari.",
+      "Cara pakai: ikuti petunjuk dokter atau pharmacist; beberapa obat perlu diminum bersama atau setelah makan.",
+      "Peringatan: ringkasan umum — verifikasi dengan petunjuk resmi (SmPC/BPOM) dan konsultasikan dengan tenaga kesehatan."
+    ]
+  },
+  "losartan": {
+    "nama": "Losartan",
+    "indikasi": "hipertensi, proteksi ginjal",
+    "poin": [
+      "Indikasi: hipertensi, proteksi ginjal.",
+      "Dosis umum dewasa: 50 mg sekali sehari.",
+      "Cara pakai: ikuti petunjuk dokter atau pharmacist; beberapa obat perlu diminum bersama atau setelah makan.",
+      "Peringatan: ringkasan umum — verifikasi dengan petunjuk resmi (SmPC/BPOM) dan konsultasikan dengan tenaga kesehatan."
+    ]
+  },
+  "amlodipine": {
+    "nama": "Amlodipine",
+    "indikasi": "hipertensi, angina",
+    "poin": [
+      "Indikasi: hipertensi, angina.",
+      "Dosis umum dewasa: 5–10 mg sekali sehari.",
+      "Cara pakai: ikuti petunjuk dokter atau pharmacist; beberapa obat perlu diminum bersama atau setelah makan.",
+      "Peringatan: ringkasan umum — verifikasi dengan petunjuk resmi (SmPC/BPOM) dan konsultasikan dengan tenaga kesehatan."
+    ]
+  },
+  "atenolol": {
+    "nama": "Atenolol",
+    "indikasi": "hipertensi, angina",
+    "poin": [
+      "Indikasi: hipertensi, angina.",
+      "Dosis umum dewasa: 25–100 mg sekali sehari.",
+      "Cara pakai: ikuti petunjuk dokter atau pharmacist; beberapa obat perlu diminum bersama atau setelah makan.",
+      "Peringatan: ringkasan umum — verifikasi dengan petunjuk resmi (SmPC/BPOM) dan konsultasikan dengan tenaga kesehatan."
+    ]
+  },
+  "metoprolol": {
+    "nama": "Metoprolol",
+    "indikasi": "hipertensi, angina, gagal jantung",
+    "poin": [
+      "Indikasi: hipertensi, angina, gagal jantung.",
+      "Dosis umum dewasa: 25–200 mg/hari tergantung formulasi.",
+      "Cara pakai: ikuti petunjuk dokter atau pharmacist; beberapa obat perlu diminum bersama atau setelah makan.",
+      "Peringatan: ringkasan umum — verifikasi dengan petunjuk resmi (SmPC/BPOM) dan konsultasikan dengan tenaga kesehatan."
+    ]
+  },
+  "propranolol": {
+    "nama": "Propranolol",
+    "indikasi": "tremor, hipertensi, migrain profilaksis",
+    "poin": [
+      "Indikasi: tremor, hipertensi, migrain profilaksis.",
+      "Dosis umum dewasa: 40–160 mg/hari.",
+      "Cara pakai: ikuti petunjuk dokter atau pharmacist; beberapa obat perlu diminum bersama atau setelah makan.",
+      "Peringatan: ringkasan umum — verifikasi dengan petunjuk resmi (SmPC/BPOM) dan konsultasikan dengan tenaga kesehatan."
+    ]
+  },
+  "furosemide": {
+    "nama": "Furosemide",
+    "indikasi": "edema, gagal jantung",
+    "poin": [
+      "Indikasi: edema, gagal jantung.",
+      "Dosis umum dewasa: 20–80 mg sekali atau dua kali sehari.",
+      "Cara pakai: ikuti petunjuk dokter atau pharmacist; beberapa obat perlu diminum bersama atau setelah makan.",
+      "Peringatan: ringkasan umum — verifikasi dengan petunjuk resmi (SmPC/BPOM) dan konsultasikan dengan tenaga kesehatan."
+    ]
+  },
+  "hydrochlorothiazide": {
+    "nama": "Hydrochlorothiazide",
+    "indikasi": "hipertensi, edema ringan",
+    "poin": [
+      "Indikasi: hipertensi, edema ringan.",
+      "Dosis umum dewasa: 12.5–25 mg sekali sehari.",
+      "Cara pakai: ikuti petunjuk dokter atau pharmacist; beberapa obat perlu diminum bersama atau setelah makan.",
+      "Peringatan: ringkasan umum — verifikasi dengan petunjuk resmi (SmPC/BPOM) dan konsultasikan dengan tenaga kesehatan."
+    ]
+  },
+  "spironolactone": {
+    "nama": "Spironolactone",
+    "indikasi": "gagal jantung, hipertensi, edema",
+    "poin": [
+      "Indikasi: gagal jantung, hipertensi, edema.",
+      "Dosis umum dewasa: 25–100 mg sekali sehari.",
+      "Cara pakai: ikuti petunjuk dokter atau pharmacist; beberapa obat perlu diminum bersama atau setelah makan.",
+      "Peringatan: ringkasan umum — verifikasi dengan petunjuk resmi (SmPC/BPOM) dan konsultasikan dengan tenaga kesehatan."
+    ]
+  },
+  "warfarin": {
+    "nama": "Warfarin",
+    "indikasi": "antikoagulan oral",
+    "poin": [
+      "Indikasi: antikoagulan oral.",
+      "Dosis umum dewasa: dosis individual berdasarkan INR.",
+      "Cara pakai: ikuti petunjuk dokter atau pharmacist; beberapa obat perlu diminum bersama atau setelah makan.",
+      "Peringatan: ringkasan umum — verifikasi dengan petunjuk resmi (SmPC/BPOM) dan konsultasikan dengan tenaga kesehatan."
+    ]
+  },
+  "enoxaparin": {
+    "nama": "Enoksaparin",
+    "indikasi": "profilaksis & terapi tromboemboli",
+    "poin": [
+      "Indikasi: profilaksis & terapi tromboemboli.",
+      "Dosis umum dewasa: 40 mg SC sekali sehari (profilaksis) atau berdasar berat.",
+      "Cara pakai: ikuti petunjuk dokter atau pharmacist; beberapa obat perlu diminum bersama atau setelah makan.",
+      "Peringatan: ringkasan umum — verifikasi dengan petunjuk resmi (SmPC/BPOM) dan konsultasikan dengan tenaga kesehatan."
+    ]
+  },
+  "rivaroxaban": {
+    "nama": "Rivaroxaban",
+    "indikasi": "antikoagulan DOAC",
+    "poin": [
+      "Indikasi: antikoagulan DOAC.",
+      "Dosis umum dewasa: 10–20 mg sekali sehari tergantung indikasi.",
+      "Cara pakai: ikuti petunjuk dokter atau pharmacist; beberapa obat perlu diminum bersama atau setelah makan.",
+      "Peringatan: ringkasan umum — verifikasi dengan petunjuk resmi (SmPC/BPOM) dan konsultasikan dengan tenaga kesehatan."
+    ]
+  },
+  "apixaban": {
+    "nama": "Apixaban",
+    "indikasi": "antikoagulan DOAC",
+    "poin": [
+      "Indikasi: antikoagulan DOAC.",
+      "Dosis umum dewasa: 2.5–5 mg dua kali sehari.",
+      "Cara pakai: ikuti petunjuk dokter atau pharmacist; beberapa obat perlu diminum bersama atau setelah makan.",
+      "Peringatan: ringkasan umum — verifikasi dengan petunjuk resmi (SmPC/BPOM) dan konsultasikan dengan tenaga kesehatan."
+    ]
+  },
+  "dabigatran": {
+    "nama": "Dabigatran",
+    "indikasi": "antikoagulan DOAC",
+    "poin": [
+      "Indikasi: antikoagulan DOAC.",
+      "Dosis umum dewasa: 110–150 mg dua kali sehari.",
+      "Cara pakai: ikuti petunjuk dokter atau pharmacist; beberapa obat perlu diminum bersama atau setelah makan.",
+      "Peringatan: ringkasan umum — verifikasi dengan petunjuk resmi (SmPC/BPOM) dan konsultasikan dengan tenaga kesehatan."
+    ]
+  },
+  "heparin": {
+    "nama": "Heparin",
+    "indikasi": "antikoagulan intravena/subkutan",
+    "poin": [
+      "Indikasi: antikoagulan intravena/subkutan.",
+      "Dosis umum dewasa: dosis sesuai protokol RS.",
+      "Cara pakai: ikuti petunjuk dokter atau pharmacist; beberapa obat perlu diminum bersama atau setelah makan.",
+      "Peringatan: ringkasan umum — verifikasi dengan petunjuk resmi (SmPC/BPOM) dan konsultasikan dengan tenaga kesehatan."
+    ]
+  },
+  "digoxin": {
+    "nama": "Digoxin",
+    "indikasi": "gagal jantung, AF",
+    "poin": [
+      "Indikasi: gagal jantung, AF.",
+      "Dosis umum dewasa: 62.5–125 mcg sekali sehari (bervariasi).",
+      "Cara pakai: ikuti petunjuk dokter atau pharmacist; beberapa obat perlu diminum bersama atau setelah makan.",
+      "Peringatan: ringkasan umum — verifikasi dengan petunjuk resmi (SmPC/BPOM) dan konsultasikan dengan tenaga kesehatan."
+    ]
+  },
+  "nitroglycerin": {
+    "nama": "Nitroglycerin Sublingual",
+    "indikasi": "angina akut",
+    "poin": [
+      "Indikasi: angina akut.",
+      "Dosis umum dewasa: sublingual 0.3–0.6 mg per dosis, ulang tiap 5 menit hingga 3 kali.",
+      "Cara pakai: ikuti petunjuk dokter atau pharmacist; beberapa obat perlu diminum bersama atau setelah makan.",
+      "Peringatan: ringkasan umum — verifikasi dengan petunjuk resmi (SmPC/BPOM) dan konsultasikan dengan tenaga kesehatan."
+    ]
+  },
+  "isosorbide_mononitrate": {
+    "nama": "Isosorbide Mononitrate",
+    "indikasi": "pencegahan angina",
+    "poin": [
+      "Indikasi: pencegahan angina.",
+      "Dosis umum dewasa: 20–60 mg sehari tergantung sediaan.",
+      "Cara pakai: ikuti petunjuk dokter atau pharmacist; beberapa obat perlu diminum bersama atau setelah makan.",
+      "Peringatan: ringkasan umum — verifikasi dengan petunjuk resmi (SmPC/BPOM) dan konsultasikan dengan tenaga kesehatan."
+    ]
+  },
+  "metformin": {
+    "nama": "Metformin",
+    "indikasi": "diabetes tipe 2",
+    "poin": [
+      "Indikasi: diabetes tipe 2.",
+      "Dosis umum dewasa: 500 mg sekali/two times daily titrate to 2000 mg/day.",
+      "Cara pakai: ikuti petunjuk dokter atau pharmacist; beberapa obat perlu diminum bersama atau setelah makan.",
+      "Peringatan: ringkasan umum — verifikasi dengan petunjuk resmi (SmPC/BPOM) dan konsultasikan dengan tenaga kesehatan."
+    ]
+  },
+  "glimepiride": {
+    "nama": "Glimepiride",
+    "indikasi": "diabetes tipe 2",
+    "poin": [
+      "Indikasi: diabetes tipe 2.",
+      "Dosis umum dewasa: 1–2 mg sekali sehari sebelum sarapan.",
+      "Cara pakai: ikuti petunjuk dokter atau pharmacist; beberapa obat perlu diminum bersama atau setelah makan.",
+      "Peringatan: ringkasan umum — verifikasi dengan petunjuk resmi (SmPC/BPOM) dan konsultasikan dengan tenaga kesehatan."
+    ]
+  },
+  "insulin_rapid": {
+    "nama": "Insulin kerja cepat",
+    "indikasi": "kontrol prandial diabetes",
+    "poin": [
+      "Indikasi: kontrol prandial diabetes.",
+      "Dosis umum dewasa: dosis individual sesuai rasio karbohidrat.",
+      "Cara pakai: ikuti petunjuk dokter atau pharmacist; beberapa obat perlu diminum bersama atau setelah makan.",
+      "Peringatan: ringkasan umum — verifikasi dengan petunjuk resmi (SmPC/BPOM) dan konsultasikan dengan tenaga kesehatan."
+    ]
+  },
+  "insulin_long": {
+    "nama": "Insulin basal",
+    "indikasi": "kontrol gula basal",
+    "poin": [
+      "Indikasi: kontrol gula basal.",
+      "Dosis umum dewasa: dosis individual (mis. 10 unit/hari awal).",
+      "Cara pakai: ikuti petunjuk dokter atau pharmacist; beberapa obat perlu diminum bersama atau setelah makan.",
+      "Peringatan: ringkasan umum — verifikasi dengan petunjuk resmi (SmPC/BPOM) dan konsultasikan dengan tenaga kesehatan."
+    ]
+  },
+  "levothyroxine": {
+    "nama": "Levothyroxine",
+    "indikasi": "hipotiroidisme",
+    "poin": [
+      "Indikasi: hipotiroidisme.",
+      "Dosis umum dewasa: 50–100 mcg sekali sehari, sesuaikan TSH.",
+      "Cara pakai: ikuti petunjuk dokter atau pharmacist; beberapa obat perlu diminum bersama atau setelah makan.",
+      "Peringatan: ringkasan umum — verifikasi dengan petunjuk resmi (SmPC/BPOM) dan konsultasikan dengan tenaga kesehatan."
+    ]
+  },
+  "sertralin": {
+    "nama": "Sertralin",
+    "indikasi": "depresi, OCD, gangguan kecemasan",
+    "poin": [
+      "Indikasi: depresi, OCD, gangguan kecemasan.",
+      "Dosis umum dewasa: 25–50 mg sekali sehari, titrasi.",
+      "Cara pakai: ikuti petunjuk dokter atau pharmacist; beberapa obat perlu diminum bersama atau setelah makan.",
+      "Peringatan: ringkasan umum — verifikasi dengan petunjuk resmi (SmPC/BPOM) dan konsultasikan dengan tenaga kesehatan."
+    ]
+  },
+  "fluoxetine": {
+    "nama": "Fluoxetine",
+    "indikasi": "depresi, OCD",
+    "poin": [
+      "Indikasi: depresi, OCD.",
+      "Dosis umum dewasa: 20 mg sekali sehari.",
+      "Cara pakai: ikuti petunjuk dokter atau pharmacist; beberapa obat perlu diminum bersama atau setelah makan.",
+      "Peringatan: ringkasan umum — verifikasi dengan petunjuk resmi (SmPC/BPOM) dan konsultasikan dengan tenaga kesehatan."
+    ]
+  },
+  "citalopram": {
+    "nama": "Citalopram",
+    "indikasi": "depresi",
+    "poin": [
+      "Indikasi: depresi.",
+      "Dosis umum dewasa: 20 mg sekali sehari.",
+      "Cara pakai: ikuti petunjuk dokter atau pharmacist; beberapa obat perlu diminum bersama atau setelah makan.",
+      "Peringatan: ringkasan umum — verifikasi dengan petunjuk resmi (SmPC/BPOM) dan konsultasikan dengan tenaga kesehatan."
+    ]
+  },
+  "escitalopram": {
+    "nama": "Escitalopram",
+    "indikasi": "depresi, kecemasan",
+    "poin": [
+      "Indikasi: depresi, kecemasan.",
+      "Dosis umum dewasa: 10 mg sekali sehari.",
+      "Cara pakai: ikuti petunjuk dokter atau pharmacist; beberapa obat perlu diminum bersama atau setelah makan.",
+      "Peringatan: ringkasan umum — verifikasi dengan petunjuk resmi (SmPC/BPOM) dan konsultasikan dengan tenaga kesehatan."
+    ]
+  },
+  "diazepam": {
+    "nama": "Diazepam",
+    "indikasi": "kecemasan, kejang",
+    "poin": [
+      "Indikasi: kecemasan, kejang.",
+      "Dosis umum dewasa: 2–10 mg 2–4 kali sehari (jangka pendek).",
+      "Cara pakai: ikuti petunjuk dokter atau pharmacist; beberapa obat perlu diminum bersama atau setelah makan.",
+      "Peringatan: ringkasan umum — verifikasi dengan petunjuk resmi (SmPC/BPOM) dan konsultasikan dengan tenaga kesehatan."
+    ]
+  },
+  "alprazolam": {
+    "nama": "Alprazolam",
+    "indikasi": "gangguan kecemasan, panic disorder",
+    "poin": [
+      "Indikasi: gangguan kecemasan, panic disorder.",
+      "Dosis umum dewasa: 0.25–0.5 mg 2–3 kali sehari.",
+      "Cara pakai: ikuti petunjuk dokter atau pharmacist; beberapa obat perlu diminum bersama atau setelah makan.",
+      "Peringatan: ringkasan umum — verifikasi dengan petunjuk resmi (SmPC/BPOM) dan konsultasikan dengan tenaga kesehatan."
+    ]
+  },
+  "olanzapine": {
+    "nama": "Olanzapine",
+    "indikasi": "skizofrenia, bipolar",
+    "poin": [
+      "Indikasi: skizofrenia, bipolar.",
+      "Dosis umum dewasa: 5–20 mg sekali sehari.",
+      "Cara pakai: ikuti petunjuk dokter atau pharmacist; beberapa obat perlu diminum bersama atau setelah makan.",
+      "Peringatan: ringkasan umum — verifikasi dengan petunjuk resmi (SmPC/BPOM) dan konsultasikan dengan tenaga kesehatan."
+    ]
+  },
+  "risperidone": {
+    "nama": "Risperidone",
+    "indikasi": "skizofrenia, bipolar",
+    "poin": [
+      "Indikasi: skizofrenia, bipolar.",
+      "Dosis umum dewasa: 1–6 mg per hari.",
+      "Cara pakai: ikuti petunjuk dokter atau pharmacist; beberapa obat perlu diminum bersama atau setelah makan.",
+      "Peringatan: ringkasan umum — verifikasi dengan petunjuk resmi (SmPC/BPOM) dan konsultasikan dengan tenaga kesehatan."
+    ]
+  },
+  "haloperidol": {
+    "nama": "Haloperidol",
+    "indikasi": "psikiatri akut",
+    "poin": [
+      "Indikasi: psikiatri akut.",
+      "Dosis umum dewasa: dosis tergantung indikasi.",
+      "Cara pakai: ikuti petunjuk dokter atau pharmacist; beberapa obat perlu diminum bersama atau setelah makan.",
+      "Peringatan: ringkasan umum — verifikasi dengan petunjuk resmi (SmPC/BPOM) dan konsultasikan dengan tenaga kesehatan."
+    ]
+  },
+  "lithium": {
+    "nama": "Lithium Carbonate",
+    "indikasi": "bipolar",
+    "poin": [
+      "Indikasi: bipolar.",
+      "Dosis umum dewasa: dosis disesuaikan berdasarkan level serum.",
+      "Cara pakai: ikuti petunjuk dokter atau pharmacist; beberapa obat perlu diminum bersama atau setelah makan.",
+      "Peringatan: ringkasan umum — verifikasi dengan petunjuk resmi (SmPC/BPOM) dan konsultasikan dengan tenaga kesehatan."
+    ]
+  },
+  "valproate": {
+    "nama": "Valproate",
+    "indikasi": "epilepsi, bipolar",
+    "poin": [
+      "Indikasi: epilepsi, bipolar.",
+      "Dosis umum dewasa: 600–2000 mg/hari tergantung level.",
+      "Cara pakai: ikuti petunjuk dokter atau pharmacist; beberapa obat perlu diminum bersama atau setelah makan.",
+      "Peringatan: ringkasan umum — verifikasi dengan petunjuk resmi (SmPC/BPOM) dan konsultasikan dengan tenaga kesehatan."
+    ]
+  },
+  "carbamazepine": {
+    "nama": "Carbamazepine",
+    "indikasi": "epilepsi, neuralgia",
+    "poin": [
+      "Indikasi: epilepsi, neuralgia.",
+      "Dosis umum dewasa: 100–200 mg dua kali sehari inisiasi.",
+      "Cara pakai: ikuti petunjuk dokter atau pharmacist; beberapa obat perlu diminum bersama atau setelah makan.",
+      "Peringatan: ringkasan umum — verifikasi dengan petunjuk resmi (SmPC/BPOM) dan konsultasikan dengan tenaga kesehatan."
+    ]
+  },
+  "levetiracetam": {
+    "nama": "Levetiracetam",
+    "indikasi": "epilepsi",
+    "poin": [
+      "Indikasi: epilepsi.",
+      "Dosis umum dewasa: 500–1500 mg dua kali sehari.",
+      "Cara pakai: ikuti petunjuk dokter atau pharmacist; beberapa obat perlu diminum bersama atau setelah makan.",
+      "Peringatan: ringkasan umum — verifikasi dengan petunjuk resmi (SmPC/BPOM) dan konsultasikan dengan tenaga kesehatan."
+    ]
+  },
+  "phenytoin": {
+    "nama": "Phenytoin",
+    "indikasi": "epilepsi, status epilepticus",
+    "poin": [
+      "Indikasi: epilepsi, status epilepticus.",
+      "Dosis umum dewasa: maintenance berdasar level.",
+      "Cara pakai: ikuti petunjuk dokter atau pharmacist; beberapa obat perlu diminum bersama atau setelah makan.",
+      "Peringatan: ringkasan umum — verifikasi dengan petunjuk resmi (SmPC/BPOM) dan konsultasikan dengan tenaga kesehatan."
+    ]
+  },
+  "topiramate": {
+    "nama": "Topiramate",
+    "indikasi": "epilepsi, profilaksis migrain",
+    "poin": [
+      "Indikasi: epilepsi, profilaksis migrain.",
+      "Dosis umum dewasa: mulai 25 mg/hari titrasi.",
+      "Cara pakai: ikuti petunjuk dokter atau pharmacist; beberapa obat perlu diminum bersama atau setelah makan.",
+      "Peringatan: ringkasan umum — verifikasi dengan petunjuk resmi (SmPC/BPOM) dan konsultasikan dengan tenaga kesehatan."
+    ]
+  },
+  "sumatriptan": {
+    "nama": "Sumatriptan",
+    "indikasi": "migraine akut",
+    "poin": [
+      "Indikasi: migraine akut.",
+      "Dosis umum dewasa: 50–100 mg saat serangan (maks 200 mg/24 jam).",
+      "Cara pakai: ikuti petunjuk dokter atau pharmacist; beberapa obat perlu diminum bersama atau setelah makan.",
+      "Peringatan: ringkasan umum — verifikasi dengan petunjuk resmi (SmPC/BPOM) dan konsultasikan dengan tenaga kesehatan."
+    ]
+  },
+  "ondansetron": {
+    "nama": "Ondansetron",
+    "indikasi": "mual muntah",
+    "poin": [
+      "Indikasi: mual muntah.",
+      "Dosis umum dewasa: 4–8 mg per dosis sesuai indikasi.",
+      "Cara pakai: ikuti petunjuk dokter atau pharmacist; beberapa obat perlu diminum bersama atau setelah makan.",
+      "Peringatan: ringkasan umum — verifikasi dengan petunjuk resmi (SmPC/BPOM) dan konsultasikan dengan tenaga kesehatan."
+    ]
+  },
+  "domperidone": {
+    "nama": "Domperidone",
+    "indikasi": "mual, prokinetik",
+    "poin": [
+      "Indikasi: mual, prokinetik.",
+      "Dosis umum dewasa: 10 mg tiga kali sehari sebelum makan.",
+      "Cara pakai: ikuti petunjuk dokter atau pharmacist; beberapa obat perlu diminum bersama atau setelah makan.",
+      "Peringatan: ringkasan umum — verifikasi dengan petunjuk resmi (SmPC/BPOM) dan konsultasikan dengan tenaga kesehatan."
+    ]
+  },
+  "metoclopramide": {
+    "nama": "Metoclopramide",
+    "indikasi": "mual, gastroparesis",
+    "poin": [
+      "Indikasi: mual, gastroparesis.",
+      "Dosis umum dewasa: 10 mg 3–4 kali sehari.",
+      "Cara pakai: ikuti petunjuk dokter atau pharmacist; beberapa obat perlu diminum bersama atau setelah makan.",
+      "Peringatan: ringkasan umum — verifikasi dengan petunjuk resmi (SmPC/BPOM) dan konsultasikan dengan tenaga kesehatan."
+    ]
+  },
+  "omeprazole": {
+    "nama": "Omeprazole",
+    "indikasi": "GERD, ulkus",
+    "poin": [
+      "Indikasi: GERD, ulkus.",
+      "Dosis umum dewasa: 20–40 mg sekali sehari.",
+      "Cara pakai: ikuti petunjuk dokter atau pharmacist; beberapa obat perlu diminum bersama atau setelah makan.",
+      "Peringatan: ringkasan umum — verifikasi dengan petunjuk resmi (SmPC/BPOM) dan konsultasikan dengan tenaga kesehatan."
+    ]
+  },
+  "pantoprazole": {
+    "nama": "Pantoprazole",
+    "indikasi": "GERD, ulkus",
+    "poin": [
+      "Indikasi: GERD, ulkus.",
+      "Dosis umum dewasa: 20–40 mg sekali sehari.",
+      "Cara pakai: ikuti petunjuk dokter atau pharmacist; beberapa obat perlu diminum bersama atau setelah makan.",
+      "Peringatan: ringkasan umum — verifikasi dengan petunjuk resmi (SmPC/BPOM) dan konsultasikan dengan tenaga kesehatan."
+    ]
+  },
+  "lansoprazole": {
+    "nama": "Lansoprazole",
+    "indikasi": "GERD",
+    "poin": [
+      "Indikasi: GERD.",
+      "Dosis umum dewasa: 15–30 mg sekali sehari.",
+      "Cara pakai: ikuti petunjuk dokter atau pharmacist; beberapa obat perlu diminum bersama atau setelah makan.",
+      "Peringatan: ringkasan umum — verifikasi dengan petunjuk resmi (SmPC/BPOM) dan konsultasikan dengan tenaga kesehatan."
+    ]
+  },
+  "loperamide": {
+    "nama": "Loperamide",
+    "indikasi": "diare akut",
+    "poin": [
+      "Indikasi: diare akut.",
+      "Dosis umum dewasa: 4 mg awal lalu 2 mg setelah tiap BAB (batas harian).",
+      "Cara pakai: ikuti petunjuk dokter atau pharmacist; beberapa obat perlu diminum bersama atau setelah makan.",
+      "Peringatan: ringkasan umum — verifikasi dengan petunjuk resmi (SmPC/BPOM) dan konsultasikan dengan tenaga kesehatan."
+    ]
+  },
+  "ferrous_sulfate": {
+    "nama": "Ferrous Sulfate",
+    "indikasi": "anemia defisiensi besi",
+    "poin": [
+      "Indikasi: anemia defisiensi besi.",
+      "Dosis umum dewasa: 200 mg ferrous sulfate 1–3×/hari tergantung kebutuhan.",
+      "Cara pakai: ikuti petunjuk dokter atau pharmacist; beberapa obat perlu diminum bersama atau setelah makan.",
+      "Peringatan: ringkasan umum — verifikasi dengan petunjuk resmi (SmPC/BPOM) dan konsultasikan dengan tenaga kesehatan."
+    ]
+  },
+  "folic_acid": {
+    "nama": "Folic Acid",
+    "indikasi": "prekonsepsi, anemia defisiensi folat",
+    "poin": [
+      "Indikasi: prekonsepsi, anemia defisiensi folat.",
+      "Dosis umum dewasa: 400 mcg sekali sehari (profilaksis).",
+      "Cara pakai: ikuti petunjuk dokter atau pharmacist; beberapa obat perlu diminum bersama atau setelah makan.",
+      "Peringatan: ringkasan umum — verifikasi dengan petunjuk resmi (SmPC/BPOM) dan konsultasikan dengan tenaga kesehatan."
+    ]
+  },
+  "vitamin_d": {
+    "nama": "Vitamin D",
+    "indikasi": "defisiensi vitamin D, tulang",
+    "poin": [
+      "Indikasi: defisiensi vitamin D, tulang.",
+      "Dosis umum dewasa: 800–2000 IU/hari tergantung kebutuhan.",
+      "Cara pakai: ikuti petunjuk dokter atau pharmacist; beberapa obat perlu diminum bersama atau setelah makan.",
+      "Peringatan: ringkasan umum — verifikasi dengan petunjuk resmi (SmPC/BPOM) dan konsultasikan dengan tenaga kesehatan."
+    ]
+  },
+  "calcium_carbonate": {
+    "nama": "Calcium Carbonate",
+    "indikasi": "suplemen kalsium",
+    "poin": [
+      "Indikasi: suplemen kalsium.",
+      "Dosis umum dewasa: 500–1000 mg elemental calcium per dosis dibagi.",
+      "Cara pakai: ikuti petunjuk dokter atau pharmacist; beberapa obat perlu diminum bersama atau setelah makan.",
+      "Peringatan: ringkasan umum — verifikasi dengan petunjuk resmi (SmPC/BPOM) dan konsultasikan dengan tenaga kesehatan."
+    ]
+  },
+  "alendronate": {
+    "nama": "Alendronate",
+    "indikasi": "osteoporosis",
+    "poin": [
+      "Indikasi: osteoporosis.",
+      "Dosis umum dewasa: 70 mg sekali weekly atau 10 mg daily.",
+      "Cara pakai: ikuti petunjuk dokter atau pharmacist; beberapa obat perlu diminum bersama atau setelah makan.",
+      "Peringatan: ringkasan umum — verifikasi dengan petunjuk resmi (SmPC/BPOM) dan konsultasikan dengan tenaga kesehatan."
+    ]
+  },
+  "risedronate": {
+    "nama": "Risedronate",
+    "indikasi": "osteoporosis",
+    "poin": [
+      "Indikasi: osteoporosis.",
+      "Dosis umum dewasa: 35 mg once weekly.",
+      "Cara pakai: ikuti petunjuk dokter atau pharmacist; beberapa obat perlu diminum bersama atau setelah makan.",
+      "Peringatan: ringkasan umum — verifikasi dengan petunjuk resmi (SmPC/BPOM) dan konsultasikan dengan tenaga kesehatan."
+    ]
+  },
+  "gabapentin": {
+    "nama": "Gabapentin",
+    "indikasi": "nyeri neuropatik, epilepsi adjuvan",
+    "poin": [
+      "Indikasi: nyeri neuropatik, epilepsi adjuvan.",
+      "Dosis umum dewasa: 300 mg mulai, titrasi sampai 900–3600 mg/hari.",
+      "Cara pakai: ikuti petunjuk dokter atau pharmacist; beberapa obat perlu diminum bersama atau setelah makan.",
+      "Peringatan: ringkasan umum — verifikasi dengan petunjuk resmi (SmPC/BPOM) dan konsultasikan dengan tenaga kesehatan."
+    ]
+  },
+  "pregabalin": {
+    "nama": "Pregabalin",
+    "indikasi": "nyeri neuropatik, fibromyalgia",
+    "poin": [
+      "Indikasi: nyeri neuropatik, fibromyalgia.",
+      "Dosis umum dewasa: 150–600 mg/hari dibagi.",
+      "Cara pakai: ikuti petunjuk dokter atau pharmacist; beberapa obat perlu diminum bersama atau setelah makan.",
+      "Peringatan: ringkasan umum — verifikasi dengan petunjuk resmi (SmPC/BPOM) dan konsultasikan dengan tenaga kesehatan."
+    ]
+  },
+  "duloxetine": {
+    "nama": "Duloxetine",
+    "indikasi": "depresi, nyeri neuropatik",
+    "poin": [
+      "Indikasi: depresi, nyeri neuropatik.",
+      "Dosis umum dewasa: 30–60 mg sekali sehari.",
+      "Cara pakai: ikuti petunjuk dokter atau pharmacist; beberapa obat perlu diminum bersama atau setelah makan.",
+      "Peringatan: ringkasan umum — verifikasi dengan petunjuk resmi (SmPC/BPOM) dan konsultasikan dengan tenaga kesehatan."
+    ]
+  },
+  "tramadol": {
+    "nama": "Tramadol",
+    "indikasi": "nyeri sedang-berat",
+    "poin": [
+      "Indikasi: nyeri sedang-berat.",
+      "Dosis umum dewasa: 50–100 mg tiap 4–6 jam sesuai kebutuhan.",
+      "Cara pakai: ikuti petunjuk dokter atau pharmacist; beberapa obat perlu diminum bersama atau setelah makan.",
+      "Peringatan: ringkasan umum — verifikasi dengan petunjuk resmi (SmPC/BPOM) dan konsultasikan dengan tenaga kesehatan."
+    ]
+  },
+  "codeine": {
+    "nama": "Codeine",
+    "indikasi": "nyeri sedang (kombinasi)",
+    "poin": [
+      "Indikasi: nyeri sedang (kombinasi).",
+      "Dosis umum dewasa: dosis kombinasi sesuai produk; hati-hati dengan metabolisme CYP2D6.",
+      "Cara pakai: ikuti petunjuk dokter atau pharmacist; beberapa obat perlu diminum bersama atau setelah makan.",
+      "Peringatan: ringkasan umum — verifikasi dengan petunjuk resmi (SmPC/BPOM) dan konsultasikan dengan tenaga kesehatan."
+    ]
+  },
+  "morphine": {
+    "nama": "Morphine",
+    "indikasi": "nyeri hebat",
+    "poin": [
+      "Indikasi: nyeri hebat.",
+      "Dosis umum dewasa: dosis individual; gunakan di bawah pengawasan.",
+      "Cara pakai: ikuti petunjuk dokter atau pharmacist; beberapa obat perlu diminum bersama atau setelah makan.",
+      "Peringatan: ringkasan umum — verifikasi dengan petunjuk resmi (SmPC/BPOM) dan konsultasikan dengan tenaga kesehatan."
+    ]
+  },
+  "naloxone": {
+    "nama": "Naloxone",
+    "indikasi": "overdosis opioid",
+    "poin": [
+      "Indikasi: overdosis opioid.",
+      "Dosis umum dewasa: intranasal/IV/IM untuk membalikkan efek opioid.",
+      "Cara pakai: ikuti petunjuk dokter atau pharmacist; beberapa obat perlu diminum bersama atau setelah makan.",
+      "Peringatan: ringkasan umum — verifikasi dengan petunjuk resmi (SmPC/BPOM) dan konsultasikan dengan tenaga kesehatan."
+    ]
+  },
+  "gentamicin_iv": {
+    "nama": "Gentamicin (IV)",
+    "indikasi": "infeksi gram-negatif serius",
+    "poin": [
+      "Indikasi: infeksi gram-negatif serius.",
+      "Dosis umum dewasa: dosis berdasarkan berat; pantau level dan ginjal.",
+      "Cara pakai: ikuti petunjuk dokter atau pharmacist; beberapa obat perlu diminum bersama atau setelah makan.",
+      "Peringatan: ringkasan umum — verifikasi dengan petunjuk resmi (SmPC/BPOM) dan konsultasikan dengan tenaga kesehatan."
+    ]
+  },
+  "meropenem_iv": {
+    "nama": "Meropenem (IV)",
+    "indikasi": "infeksi nosokomial berat",
+    "poin": [
+      "Indikasi: infeksi nosokomial berat.",
+      "Dosis umum dewasa: diberikan IV di rumah sakit.",
+      "Cara pakai: ikuti petunjuk dokter atau pharmacist; beberapa obat perlu diminum bersama atau setelah makan.",
+      "Peringatan: ringkasan umum — verifikasi dengan petunjuk resmi (SmPC/BPOM) dan konsultasikan dengan tenaga kesehatan."
+    ]
+  },
+  "azathioprine": {
+    "nama": "Azathioprine",
+    "indikasi": "imunosupresan",
+    "poin": [
+      "Indikasi: imunosupresan.",
+      "Dosis umum dewasa: 1–3 mg/kg/hari; monitor darah.",
+      "Cara pakai: ikuti petunjuk dokter atau pharmacist; beberapa obat perlu diminum bersama atau setelah makan.",
+      "Peringatan: ringkasan umum — verifikasi dengan petunjuk resmi (SmPC/BPOM) dan konsultasikan dengan tenaga kesehatan."
+    ]
+  },
+  "methotrexate": {
+    "nama": "Methotrexate",
+    "indikasi": "autoimun/kemoterapi",
+    "poin": [
+      "Indikasi: autoimun/kemoterapi.",
+      "Dosis umum dewasa: 7.5–25 mg seminggu untuk RA; dosis kemoterapi berbeda.",
+      "Cara pakai: ikuti petunjuk dokter atau pharmacist; beberapa obat perlu diminum bersama atau setelah makan.",
+      "Peringatan: ringkasan umum — verifikasi dengan petunjuk resmi (SmPC/BPOM) dan konsultasikan dengan tenaga kesehatan."
+    ]
+  },
+  "infliximab": {
+    "nama": "Infliximab",
+    "indikasi": "penyakit inflamasi (Crohn, RA)",
+    "poin": [
+      "Indikasi: penyakit inflamasi (Crohn, RA).",
+      "Dosis umum dewasa: infus IV—regimen tergantung indikasi.",
+      "Cara pakai: ikuti petunjuk dokter atau pharmacist; beberapa obat perlu diminum bersama atau setelah makan.",
+      "Peringatan: ringkasan umum — verifikasi dengan petunjuk resmi (SmPC/BPOM) dan konsultasikan dengan tenaga kesehatan."
+    ]
+  },
+  "adalimumab": {
+    "nama": "Adalimumab",
+    "indikasi": "penyakit autoimun",
+    "poin": [
+      "Indikasi: penyakit autoimun.",
+      "Dosis umum dewasa: 40 mg SC tiap 1–2 minggu.",
+      "Cara pakai: ikuti petunjuk dokter atau pharmacist; beberapa obat perlu diminum bersama atau setelah makan.",
+      "Peringatan: ringkasan umum — verifikasi dengan petunjuk resmi (SmPC/BPOM) dan konsultasikan dengan tenaga kesehatan."
+    ]
+  },
+  "etanercept": {
+    "nama": "Etanercept",
+    "indikasi": "penyakit autoimun",
+    "poin": [
+      "Indikasi: penyakit autoimun.",
+      "Dosis umum dewasa: 50 mg sekali seminggu atau 25 mg dua kali seminggu.",
+      "Cara pakai: ikuti petunjuk dokter atau pharmacist; beberapa obat perlu diminum bersama atau setelah makan.",
+      "Peringatan: ringkasan umum — verifikasi dengan petunjuk resmi (SmPC/BPOM) dan konsultasikan dengan tenaga kesehatan."
+    ]
+  },
+  "allopurinol": {
+    "nama": "Allopurinol",
+    "indikasi": "hiperurisemia, gout kronik",
+    "poin": [
+      "Indikasi: hiperurisemia, gout kronik.",
+      "Dosis umum dewasa: 100–300 mg sekali sehari (sesuaikan fungsi ginjal).",
+      "Cara pakai: ikuti petunjuk dokter atau pharmacist; beberapa obat perlu diminum bersama atau setelah makan.",
+      "Peringatan: ringkasan umum — verifikasi dengan petunjuk resmi (SmPC/BPOM) dan konsultasikan dengan tenaga kesehatan."
+    ]
+  },
+  "colchicine": {
+    "nama": "Colchicine",
+    "indikasi": "gout akut, profilaksis",
+    "poin": [
+      "Indikasi: gout akut, profilaksis.",
+      "Dosis umum dewasa: regimen akut dan profilaksis sesuai pedoman.",
+      "Cara pakai: ikuti petunjuk dokter atau pharmacist; beberapa obat perlu diminum bersama atau setelah makan.",
+      "Peringatan: ringkasan umum — verifikasi dengan petunjuk resmi (SmPC/BPOM) dan konsultasikan dengan tenaga kesehatan."
+    ]
+  },
+  "febuxostat": {
+    "nama": "Febuxostat",
+    "indikasi": "gout kronik",
+    "poin": [
+      "Indikasi: gout kronik.",
+      "Dosis umum dewasa: 40–80 mg sekali sehari.",
+      "Cara pakai: ikuti petunjuk dokter atau pharmacist; beberapa obat perlu diminum bersama atau setelah makan.",
+      "Peringatan: ringkasan umum — verifikasi dengan petunjuk resmi (SmPC/BPOM) dan konsultasikan dengan tenaga kesehatan."
+    ]
+  },
+  "salbutamol_inhaler": {
+    "nama": "Salbutamol (Inhaler)",
+    "indikasi": "asma, PPOK (reliever)",
+    "poin": [
+      "Indikasi: asma, PPOK (reliever).",
+      "Dosis umum dewasa: 1–2 puff saat diperlukan.",
+      "Cara pakai: ikuti petunjuk dokter atau pharmacist; beberapa obat perlu diminum bersama atau setelah makan.",
+      "Peringatan: ringkasan umum — verifikasi dengan petunjuk resmi (SmPC/BPOM) dan konsultasikan dengan tenaga kesehatan."
+    ]
+  },
+  "budesonide_inhaler": {
+    "nama": "Budesonide (Inhaler)",
+    "indikasi": "kontrol asma kronik",
+    "poin": [
+      "Indikasi: kontrol asma kronik.",
+      "Dosis umum dewasa: dosis variatif (mis. 200–800 mcg/hari).",
+      "Cara pakai: ikuti petunjuk dokter atau pharmacist; beberapa obat perlu diminum bersama atau setelah makan.",
+      "Peringatan: ringkasan umum — verifikasi dengan petunjuk resmi (SmPC/BPOM) dan konsultasikan dengan tenaga kesehatan."
+    ]
+  },
+  "montelukast": {
+    "nama": "Montelukast",
+    "indikasi": "asma, rhinitis alergika",
+    "poin": [
+      "Indikasi: asma, rhinitis alergika.",
+      "Dosis umum dewasa: 10 mg sekali sehari (dewasa).",
+      "Cara pakai: ikuti petunjuk dokter atau pharmacist; beberapa obat perlu diminum bersama atau setelah makan.",
+      "Peringatan: ringkasan umum — verifikasi dengan petunjuk resmi (SmPC/BPOM) dan konsultasikan dengan tenaga kesehatan."
+    ]
+  },
+  "tiotropium": {
+    "nama": "Tiotropium",
+    "indikasi": "PPOK (maintenance)",
+    "poin": [
+      "Indikasi: PPOK (maintenance).",
+      "Dosis umum dewasa: 18 mcg sekali sehari (tint).",
+      "Cara pakai: ikuti petunjuk dokter atau pharmacist; beberapa obat perlu diminum bersama atau setelah makan.",
+      "Peringatan: ringkasan umum — verifikasi dengan petunjuk resmi (SmPC/BPOM) dan konsultasikan dengan tenaga kesehatan."
+    ]
+  }
+}
